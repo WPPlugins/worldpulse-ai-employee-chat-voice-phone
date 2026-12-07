@@ -1,0 +1,340 @@
+/**
+ * ChatAgentix — admin settings styles.
+ */
+
+/* Test-connection result message */
+#chatai-test-result {
+    display: inline-block;
+    margin-left: 10px;
+    font-weight: 600;
+    vertical-align: middle;
+}
+
+#chatai-test-result.is-success {
+    color: #00794b;
+}
+
+#chatai-test-result.is-error {
+    color: #b32d2e;
+}
+
+/* Copy buttons sit next to their code snippet */
+.integration-method .button-small {
+    margin-top: 6px;
+}
+
+/* The color picker swatch should line up neatly in the form table */
+.chatai-admin .wp-picker-container {
+    display: inline-block;
+    vertical-align: middle;
+}
+
+/* Stack the main content above the sidebar on small screens */
+@media screen and (max-width: 782px) {
+    .chatai-admin-content {
+        grid-template-columns: 1fr !important;
+    }
+}
+
+/* Settings page layout */
+.chatai-admin {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+.chatai-admin-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding: 20px;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    color: white;
+    border-radius: 8px;
+}
+
+.chatai-logo h2 {
+    margin: 0;
+    font-size: 24px;
+}
+
+.chatai-logo p {
+    margin: 5px 0 0;
+    opacity: 0.9;
+}
+
+.status-indicator {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 500;
+}
+
+.status-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+}
+
+.status-indicator.active .status-dot {
+    background: #10b981;
+}
+
+.status-indicator.inactive .status-dot {
+    background: #ef4444;
+}
+
+.chatai-admin-content {
+    display: grid;
+    grid-template-columns: 1fr 300px;
+    gap: 20px;
+}
+
+.chatai-main {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
+
+.chatai-sidebar .chatai-card {
+    margin-bottom: 20px;
+}
+
+.chatai-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.chatai-card h3 {
+    margin-top: 0;
+    margin-bottom: 10px;
+    color: #374151;
+}
+
+.chatai-tabs {
+    border: none;
+}
+
+.chatai-tab-nav {
+    display: flex;
+    border-bottom: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+.tab-link {
+    padding: 10px 20px;
+    text-decoration: none;
+    color: #6b7280;
+    border-bottom: 2px solid transparent;
+    transition: all 0.2s;
+}
+
+.tab-link:hover,
+.tab-link.active {
+    color: #6366f1;
+    border-bottom-color: #6366f1;
+}
+
+.tab-content {
+    display: none;
+}
+
+.tab-content.active {
+    display: block;
+}
+
+.widget-preview {
+    position: relative;
+    height: 200px;
+    background: linear-gradient(135deg, #f3f4f6, #e5e7eb);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.preview-container {
+    position: relative;
+    width: 100%;
+    height: 100%;
+}
+
+.widget-demo {
+    position: absolute;
+    width: 50px;
+    height: 50px;
+}
+
+.widget-demo[data-position="bottom-right"] {
+    bottom: 15px;
+    right: 15px;
+}
+
+.widget-demo[data-position="bottom-left"] {
+    bottom: 15px;
+    left: 15px;
+}
+
+.widget-demo[data-position="top-right"] {
+    top: 15px;
+    right: 15px;
+}
+
+.widget-demo[data-position="top-left"] {
+    top: 15px;
+    left: 15px;
+}
+
+.demo-button {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #6366f1, #8b5cf6);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.demo-button:hover {
+    transform: scale(1.1);
+}
+
+.quick-start-list {
+    list-style: none;
+    padding: 0;
+}
+
+.quick-start-list li {
+    display: flex;
+    align-items: flex-start;
+    margin-bottom: 20px;
+}
+
+.step-number {
+    width: 24px;
+    height: 24px;
+    background: #6366f1;
+    color: white;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    font-weight: bold;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.step-content strong {
+    display: block;
+    margin-bottom: 4px;
+}
+
+.step-content p {
+    color: #6b7280;
+    font-size: 14px;
+    margin: 0;
+}
+
+.help-links {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.help-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    text-decoration: none;
+    color: #374151;
+    border-radius: 4px;
+    transition: background-color 0.2s;
+}
+
+.help-link:hover {
+    background-color: #f9fafb;
+    color: #6366f1;
+}
+
+.integration-method {
+    margin-bottom: 24px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.integration-method:last-child {
+    border-bottom: none;
+}
+
+.integration-method h4 {
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+.shortcode-example,
+.php-example {
+    display: block;
+    background: #f3f4f6;
+    padding: 8px 12px;
+    border-radius: 4px;
+    font-family: monospace;
+    margin: 8px 0;
+    word-break: break-all;
+}
+
+.troubleshooting-item {
+    margin-bottom: 20px;
+}
+
+.troubleshooting-item h4 {
+    margin-bottom: 8px;
+    color: #374151;
+}
+
+.troubleshooting-item ul {
+    margin-left: 20px;
+    color: #6b7280;
+}
+
+.support-info {
+    background: #f9fafb;
+    border-radius: 4px;
+    padding: 12px;
+    margin-top: 12px;
+}
+
+.support-info p {
+    margin: 4px 0;
+    font-size: 14px;
+}
+
+#test-result.success {
+    color: #10b981;
+    margin-left: 10px;
+}
+
+#test-result.error {
+    color: #ef4444;
+    margin-left: 10px;
+}
+
+@media (max-width: 1200px) {
+    .chatai-admin-content {
+        grid-template-columns: 1fr;
+    }
+}
+
+.chatai-page-select {
+    width: 300px;
+}
+
+.chatai-role-option {
+    display: block;
+    margin-bottom: 5px;
+}

@@ -1,0 +1,102 @@
+=== WorldPulse AI Employee by ChatAgentix - Plugin Installation ===
+
+ULTRA-SIMPLE SETUP (2 MINUTES)
+-------------------------------
+
+1. INSTALL: Upload and activate the plugin
+2. GET WIDGET ID: Copy from https://chatagentix.com/dashboard  
+3. PASTE: Settings → ChatAgentix Widget → Enter Widget ID
+4. ENABLE: Check "Enable Widget" box
+5. SAVE: Click "Save Settings"
+6. DONE! Widget appears on your site
+
+That's it. No API keys. No configuration. Just your Widget ID.
+
+---
+
+WHAT YOU NEED
+-------------
+
+✓ Widget ID from ChatAgentix dashboard (a long code like xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx)  
+✗ NO API keys  
+✗ NO API URLs  
+✗ NO complex setup  
+
+We handle everything else automatically!
+
+---
+
+WooCommerce Integration (Automatic)
+------------------------------------
+
+If WooCommerce is installed, the chatbot automatically can:
+
+✓ Search products  
+✓ Show product details  
+✓ Add items to cart  
+✓ Answer product questions  
+✓ Recommend products  
+
+ZERO configuration needed! Just install WooCommerce and it works.
+
+---
+
+Multilingual Support (Automatic)
+---------------------------------
+
+Automatically responds in 100+ languages:
+
+✓ Customer types in Spanish → Bot responds in Spanish  
+✓ Customer types in Chinese → Bot responds in Chinese  
+✓ Customer types in French → Bot responds in French  
+
+ZERO configuration needed! Language detection is automatic.
+
+---
+
+Customization
+-------------
+
+Basic Settings:
+- Widget ID (required)
+- Enable/disable widget
+- Welcome message
+- Title
+
+Appearance:
+- Position (corners)
+- Primary color
+- Secondary color
+
+Display Rules:
+- Show on specific pages
+- Hide on specific pages
+- User roles
+
+---
+
+Troubleshooting
+---------------
+
+Widget not showing?
+→ Check "Enable Widget" is checked
+→ Verify Widget ID is correct (copy the whole code, no spaces)
+→ Clear cache
+
+Chat not working?
+→ Check your subscription at chatagentix.com/dashboard
+→ Verify you haven't hit monthly message limits
+
+Wrong language?
+→ Language is auto-detected from customer's message
+→ Just works - no settings needed!
+
+---
+
+Support
+-------
+
+Email: support@chatagentix.com
+Dashboard: https://chatagentix.com/dashboard
+
+We're here to help! 🚀
